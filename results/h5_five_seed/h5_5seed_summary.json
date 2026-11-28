@@ -1,0 +1,134 @@
+{
+  "rule": "recorded before the seed 42, 45 and 46 runs",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "verdict_5seed_secondary": "NOT SUPPORTED",
+  "mean_pct_closed": -190.36599283794035,
+  "bootstrap95_pct_closed": [
+    -341.8173845545036,
+    -39.81866192421152
+  ],
+  "seeds_closed_direction": 0,
+  "seeds_closed_50_or_more": 0,
+  "dense_minus_full_025_mean": 0.0017261155863064204,
+  "dense_minus_full_025_boot95": [
+    -0.01775914398773295,
+    0.022282125309689205
+  ],
+  "dense_minus_full_050_mean": 0.03306301252661078,
+  "dense_minus_full_050_boot95": [
+    -0.031068598815581903,
+    0.08640349745119011
+  ],
+  "dense_minus_full_auc_mean": 0.008991109654087715,
+  "dense_minus_full_auc_boot95": [
+    -0.01226407977409374,
+    0.028801793296507873
+  ],
+  "two_seed_verdict_unchanged": "NOT SUPPORTED (seeds 43, 44; results_v3_paper2/robustness_variant/h5_verdict.json)",
+  "per_seed": [
+    {
+      "seed": 42,
+      "dense_f1_025": 0.7082011664722154,
+      "full_f1_025": 0.7034129343388337,
+      "tx_f1_025": 0.7043380063816777,
+      "gap_moe_minus_tx": -0.0009250720428439774,
+      "gap_dense_minus_tx": 0.003863160090537776,
+      "closure": -0.0029380880476937987,
+      "pct_closed": -317.6064037846333,
+      "direction": "widened",
+      "dense_minus_full_025": 0.0047882321333817535,
+      "dense_minus_full_050": -0.003923761904810197,
+      "dense_minus_full_auc": -0.0013908794365099508
+    },
+    {
+      "seed": 43,
+      "dense_f1_025": 0.7580480854046646,
+      "full_f1_025": 0.7163717401121682,
+      "tx_f1_025": 0.7368780050734426,
+      "gap_moe_minus_tx": -0.02050626496127439,
+      "gap_dense_minus_tx": 0.02117008033122203,
+      "closure": -0.0006638153699476401,
+      "pct_closed": -3.237134462083857,
+      "direction": "widened",
+      "dense_minus_full_025": 0.04167634529249642,
+      "dense_minus_full_050": 0.08871452799742702,
+      "dense_minus_full_auc": 0.041737909176867594
+    },
+    {
+      "seed": 44,
+      "dense_f1_025": 0.7579225260336384,
+      "full_f1_025": 0.7489645494919612,
+      "tx_f1_025": 0.7020508626280361,
+      "gap_moe_minus_tx": 0.046913686863925164,
+      "gap_dense_minus_tx": 0.055871663405602345,
+      "closure": -0.008957976541677182,
+      "pct_closed": -19.094590812400046,
+      "direction": "widened",
+      "dense_minus_full_025": 0.008957976541677182,
+      "dense_minus_full_050": 0.09401954799715068,
+      "dense_minus_full_auc": 0.02556776432641794
+    },
+    {
+      "seed": 45,
+      "dense_f1_025": 0.715739091226742,
+      "full_f1_025": 0.7399546813920448,
+      "tx_f1_025": 0.7556353213348674,
+      "gap_moe_minus_tx": -0.01568063994282265,
+      "gap_dense_minus_tx": -0.039896230108125486,
+      "closure": -0.024215590165302836,
+      "pct_closed": -154.42985907208978,
+      "direction": "widened",
+      "dense_minus_full_025": -0.024215590165302836,
+      "dense_minus_full_050": -0.08004458672350878,
+      "dense_minus_full_auc": -0.02849909458679223
+    },
+    {
+      "seed": 46,
+      "dense_f1_025": 0.7356477523940457,
+      "full_f1_025": 0.7582241382647661,
+      "tx_f1_025": 0.7631592775883093,
+      "gap_moe_minus_tx": -0.0049351393235431695,
+      "gap_dense_minus_tx": -0.027511525194263586,
+      "closure": -0.022576385870720417,
+      "pct_closed": -457.4619760584948,
+      "direction": "widened",
+      "dense_minus_full_025": -0.022576385870720417,
+      "dense_minus_full_050": 0.06654933526679518,
+      "dense_minus_full_auc": 0.007539848790455217
+    }
+  ],
+  "run_folders": {
+    "42": {
+      "dense_expert": "results_v3_paper2\\robustness_variant\\trace_moe_official_T16_dense_expert_seed42__v2",
+      "full_moe": "results_v3_paper2\\robustness\\trace_moe_official_T16_seed42__v2",
+      "transformer": "results_v3_paper2\\robustness\\transformer_official_T16_seed42"
+    },
+    "43": {
+      "dense_expert": "results_v3_paper2\\robustness_variant\\trace_moe_official_T16_dense_expert_seed43__v2",
+      "full_moe": "results_v3_paper2\\robustness\\trace_moe_official_T16_seed43",
+      "transformer": "results_v3_paper2\\robustness\\transformer_official_T16_seed43"
+    },
+    "44": {
+      "dense_expert": "results_v3_paper2\\robustness_variant\\trace_moe_official_T16_dense_expert_seed44",
+      "full_moe": "results_v3_paper2\\robustness\\trace_moe_official_T16_seed44",
+      "transformer": "results_v3_paper2\\robustness\\transformer_official_T16_seed44"
+    },
+    "45": {
+      "dense_expert": "results_v3_paper2\\robustness_variant\\trace_moe_official_T16_dense_expert_seed45__v2",
+      "full_moe": "results_v3_paper2\\robustness\\trace_moe_official_T16_seed45",
+      "transformer": "results_v3_paper2\\robustness\\transformer_official_T16_seed45"
+    },
+    "46": {
+      "dense_expert": "results_v3_paper2\\robustness_variant\\trace_moe_official_T16_dense_expert_seed46__v2",
+      "full_moe": "results_v3_paper2\\robustness\\trace_moe_official_T16_seed46",
+      "transformer": "results_v3_paper2\\robustness\\transformer_official_T16_seed46"
+    }
+  },
+  "note": "Seed 42 dense-expert clean-trained model was unusually robust at eps 0.5 (0.747 vs 0.45 for seeds 43, 44); not explained."
+}

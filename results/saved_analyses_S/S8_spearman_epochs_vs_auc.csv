@@ -1,0 +1,9 @@
+model,target,spearman_rho,p_exact_n5,n
+trace_moe,auc_clean_trained,-0.3,0.623837664781073,5
+trace_moe,auc_advft,-0.7999999999999999,0.10408803866182788,5
+transformer,auc_clean_trained,-0.3,0.623837664781073,5
+transformer,auc_advft,-0.8999999999999998,0.03738607346849874,5
+bilstm_dnn,auc_clean_trained,,,5
+bilstm_dnn,auc_advft,,,5
+tfsage_lite,auc_clean_trained,0.15389675281277312,0.8048288166080632,5
+tfsage_lite,auc_advft,0.35909242322980395,0.5528147466433508,5

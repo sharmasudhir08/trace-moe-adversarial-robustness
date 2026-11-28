@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Adversarial Robustness of a Mixture-of-Experts Network Intrusion Detector: A Multi-Seed Evaluation on Medical IoT Traffic"
+type: software
+authors:
+  - given-names: Sudhir Kumar
+    family-names: Sharma
+    affiliation: Sharda University
+  - given-names: Sneha
+    family-names: Vasishth
+    affiliation: LeewayHertz
+  - given-names: Ankit
+    family-names: Agrawal
+    affiliation: Northwestern University
+repository-code: "https://github.com/sharmasudhir08/trace-moe-adversarial-robustness"
+license: MIT
+year: 2026

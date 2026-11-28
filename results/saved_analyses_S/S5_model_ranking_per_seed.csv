@@ -1,0 +1,11 @@
+K,seed,order,trace_moe_rank
+K1,42,tfsage_lite > trace_moe > transformer > bilstm_dnn,2
+K1,43,tfsage_lite > trace_moe > transformer > bilstm_dnn,2
+K1,44,tfsage_lite > trace_moe > transformer > bilstm_dnn,2
+K1,45,trace_moe > tfsage_lite > transformer > bilstm_dnn,1
+K1,46,trace_moe > tfsage_lite > transformer > bilstm_dnn,1
+K5,42,tfsage_lite > trace_moe > transformer > bilstm_dnn,2
+K5,43,tfsage_lite > trace_moe > transformer > bilstm_dnn,2
+K5,44,tfsage_lite > trace_moe > transformer > bilstm_dnn,2
+K5,45,trace_moe > tfsage_lite > transformer > bilstm_dnn,1
+K5,46,trace_moe > tfsage_lite > transformer > bilstm_dnn,1

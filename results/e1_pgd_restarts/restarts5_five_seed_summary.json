@@ -1,0 +1,94 @@
+{
+  "trace_moe": {
+    "mean_auc_single20": 0.6362023851983354,
+    "mean_auc_5x5": 0.7119120196285145,
+    "mean_delta_auc": 0.07570963443017906,
+    "delta_auc_ci95": [
+      0.06796139308695368,
+      0.08315269733200396
+    ],
+    "seeds_delta_auc_positive": 5,
+    "mean_f1_05_single20": 0.3859873375810052,
+    "mean_f1_05_5x5": 0.5413256610006745,
+    "mean_delta_f1_05": 0.15533832341966936,
+    "delta_f1_05_ci95": [
+      0.11267788215392786,
+      0.1962574140360688
+    ],
+    "seeds_delta_f1_positive": 5,
+    "attack_seconds_mean_seeds_43_46": 29.324999999999996,
+    "attack_seconds_range": [
+      28.9,
+      29.9
+    ]
+  },
+  "transformer": {
+    "mean_auc_single20": 0.5780250887065872,
+    "mean_auc_5x5": 0.6951069724242049,
+    "mean_delta_auc": 0.11708188371761785,
+    "delta_auc_ci95": [
+      0.10100476102600628,
+      0.1360613767350652
+    ],
+    "seeds_delta_auc_positive": 5,
+    "mean_f1_05_single20": 0.28943180370736304,
+    "mean_f1_05_5x5": 0.48364543327338055,
+    "mean_delta_f1_05": 0.1942136295660175,
+    "delta_f1_05_ci95": [
+      0.16743456277227964,
+      0.2309727622614844
+    ],
+    "seeds_delta_f1_positive": 5,
+    "attack_seconds_mean_seeds_43_46": 14.2,
+    "attack_seconds_range": [
+      14.2,
+      14.2
+    ]
+  },
+  "tfsage_lite": {
+    "mean_auc_single20": 0.6477903748882656,
+    "mean_auc_5x5": 0.7286313157497177,
+    "mean_delta_auc": 0.0808409408614521,
+    "delta_auc_ci95": [
+      0.06942897128535339,
+      0.09225291043755082
+    ],
+    "seeds_delta_auc_positive": 5,
+    "mean_f1_05_single20": 0.40486977413238845,
+    "mean_f1_05_5x5": 0.5760478801026246,
+    "mean_delta_f1_05": 0.1711781059702362,
+    "delta_f1_05_ci95": [
+      0.11001546662863845,
+      0.23234074531183388
+    ],
+    "seeds_delta_f1_positive": 5,
+    "attack_seconds_mean_seeds_43_46": 4.875,
+    "attack_seconds_range": [
+      4.8,
+      5.1
+    ]
+  },
+  "bilstm_dnn": {
+    "mean_auc_single20": 0.4857107007728375,
+    "mean_auc_5x5": 0.414672127343007,
+    "mean_delta_auc": -0.0710385734298305,
+    "delta_auc_ci95": [
+      -0.08354003339726072,
+      -0.05853711346240027
+    ],
+    "seeds_delta_auc_positive": 0,
+    "mean_f1_05_single20": 0.27240706619511246,
+    "mean_f1_05_5x5": 0.12389691951748667,
+    "mean_delta_f1_05": -0.14851014667762574,
+    "delta_f1_05_ci95": [
+      -0.16019823858606091,
+      -0.13682205476919054
+    ],
+    "seeds_delta_f1_positive": 0,
+    "attack_seconds_mean_seeds_43_46": 18.325,
+    "attack_seconds_range": [
+      17.3,
+      20.0
+    ]
+  }
+}
